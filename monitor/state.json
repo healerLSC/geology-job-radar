@@ -1,493 +1,493 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-11T12:15:12.506924+08:00",
+  "lastRunAt": "2026-12-12T11:59:48.824847+08:00",
   "sources": {
     "cnpc-careers": {
       "fingerprint": "",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "412 Client Error: Precondition Failed for url: https://zhaopin.cnpc.com.cn/"
     },
     "sinopec-careers": {
       "fingerprint": "2df17d669d2675bd1158f3054d5fbd94a7e7d5971911fa203aa7129066b05df7",
-      "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "status": "failed",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
-      "failureCount": 0,
-      "error": null
+      "failureCount": 1,
+      "error": "HTTPSConnectionPool(host='job.sinopec.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     "cnooc-careers": {
       "fingerprint": "3e7205811742672fac2d496f3aeeaa461758019025d700b49c8627fbd9a813b5",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "cnooc-iguopin": {
       "fingerprint": "141dd8f065ff504d81ce0b5854fa44ed530addc06bf1751d976c2655d681daa4",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "chn-energy-careers": {
       "fingerprint": "316b5c3ce052ddd7004de6ad080472a484a5bb3e818187b1c9bd7e786586915f",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "chinacoal-careers": {
       "fingerprint": "7c19a48f9b97d8c2adbeaf83d0b0878aa22a2c7a10ab1608249b56ad0e3fb224",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "chinacoal-notices": {
       "fingerprint": "31a8a6beed6f3f1ca3ff00c941160cc59afe6aece94c0a8c7944ccdb03392948",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "ccgc-careers": {
       "fingerprint": "09f16f937cc65ba5b4a50cfffc15b23d3485b7671e91897c64299cd0bcfde799",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": "2026-07-14T22:27:41.377901+08:00",
-      "failureCount": 145,
+      "failureCount": 146,
       "error": "HTTPSConnectionPool(host='www.ccgc.cn', port=443): Max retries exceeded with url: /?mod=zhaopin&tid=129 (Caused by NewConnectionError(\"HTTPSConnection(host='www.ccgc.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "ccgc-research": {
       "fingerprint": "",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "HTTPSConnectionPool(host='kczy.ccgc.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='kczy.ccgc.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "cmgb-careers": {
       "fingerprint": "a05a02255eab55b7ad8a4292f84014fec6ae4dcc790d4eef2263e31322d19416",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "cmgb-first-careers": {
       "fingerprint": "",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "HTTPSConnectionPool(host='www.zykyj.com', port=443): Max retries exceeded with url: /zykyj/879977/938535/index.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.zykyj.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "ccgmb-careers": {
       "fingerprint": "493b6b953bf3efb47df0ed99abd90c5519ff6f34f93cb677e3e32924c1afac99",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "ccgmb-research": {
       "fingerprint": "",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
-      "error": "HTTPSConnectionPool(host='www.hgdyy.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hgdyy.com.cn', port=443) at 0x76bfd823de50>, 'Connection to www.hgdyy.com.cn timed out. (connect timeout=10)'))"
+      "failureCount": 149,
+      "error": "HTTPSConnectionPool(host='www.hgdyy.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hgdyy.com.cn', port=443) at 0x7aa06448e390>, 'Connection to www.hgdyy.com.cn timed out. (connect timeout=10)'))"
     },
     "ccgmb-zhejiang": {
       "fingerprint": "8b7db34f43996fe238b5c63419a06a3c571283bed7c7327fb59122ba14a4a98f",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "ccgmb-hubei": {
       "fingerprint": "c84530ad9fbcbbd7deefa865ed660b35f8dfb5614eb6c3be922e6ab7edfd79cf",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "ccgmb-hunan": {
       "fingerprint": "",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "HTTPSConnectionPool(host='www.zhhny.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.zhhny.com'. (_ssl.c:1011)\")))"
     },
     "minmetals-careers": {
       "fingerprint": "7fb726dca92ea768444b6d7618cf629db4c4649a522eaadbf57256e8acd8b93b",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "minmetals-nonferrous": {
       "fingerprint": "8281fe22da8694f2b89e45e1d5a8864e3a881f16b2121b8fbe68aeb1092cab8c",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "china-gold-careers": {
       "fingerprint": "e381cdd55d7188b8c6e6ca2a50a3f42a1f22ed33bb0a63348c3df6567874cd3f",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "china-gold-notices": {
       "fingerprint": "7d07178a31f0c6fcbcd9281dadd940a2ec9d16024d858f87efa42ab2abd55539",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "chinalco-careers": {
       "fingerprint": "141dd8f065ff504d81ce0b5854fa44ed530addc06bf1751d976c2655d681daa4",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "chinalco-notices": {
       "fingerprint": "",
       "status": "restricted",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "公开抓取受限"
     },
     "cnmc-careers": {
       "fingerprint": "e8aa7cf46a4f2779abcac54e4003e8760746df8b87ad3243ee6ee17f04b059ef",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "pipechina-careers": {
-      "fingerprint": "79df45799bdf8eda466d913a5ec2a7e67f56b0ab694d7e05d679f50786918264",
+      "fingerprint": "d19a732f9ab04cff5c61010bb42e10e17cf27d68097ffabaf7a4636411066901",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "shandong-energy-careers": {
       "fingerprint": "a00097f5e59a9c58f4ac74083eae682766d8eacc3eff94158af47d1ab38b3a7d",
-      "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "status": "failed",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
-      "failureCount": 0,
-      "error": null
+      "failureCount": 1,
+      "error": "HTTPSConnectionPool(host='zhaopin.shandong-energy.com', port=443): Max retries exceeded with url: /recruit (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
     },
     "shccig-careers": {
       "fingerprint": "96522fea1f38a36c56a95f83286385db72a66cf1829326409f5c8b3a79207d84",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": "2026-12-07T03:06:43.670501+08:00",
-      "failureCount": 4,
-      "error": "HTTPSConnectionPool(host='webhr.shccig.com', port=443): Max retries exceeded with url: /webhrN2-zp/home (Caused by ConnectTimeoutError(<HTTPSConnection(host='webhr.shccig.com', port=443) at 0x76bfd870c1d0>, 'Connection to webhr.shccig.com timed out. (connect timeout=10)'))"
+      "failureCount": 5,
+      "error": "HTTPSConnectionPool(host='webhr.shccig.com', port=443): Max retries exceeded with url: /webhrN2-zp/home (Caused by ConnectTimeoutError(<HTTPSConnection(host='webhr.shccig.com', port=443) at 0x7aa06432e900>, 'Connection to webhr.shccig.com timed out. (connect timeout=10)'))"
     },
     "jinneng-notices": {
       "fingerprint": "9f6a494a6d0fc2699b33cd4f0e393e193d1b8f2a4100ff56453ffdd8c4731a45",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "shanxi-coking-notices": {
       "fingerprint": "",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "404 Client Error:  for url: https://www.sxcc.com.cn/tzgg/"
     },
     "huaihe-energy-home": {
       "fingerprint": "",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "HTTPSConnectionPool(host='www.hhnyjt.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.hhnyjt.com', port=443): Failed to resolve 'www.hhnyjt.com' ([Errno -2] Name or service not known)\"))"
     },
     "jizhong-energy-home": {
       "fingerprint": "",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "HTTPSConnectionPool(host='www.jznyjt.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.jznyjt.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "kailuan-home": {
       "fingerprint": "1e6169870b7f11a637f9a7144391e3f018685095a492e8371c0bf7923fa1bc43",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": "2026-07-24T20:22:36.365249+08:00",
-      "failureCount": 135,
+      "failureCount": 136,
       "error": "未提取到可用正文"
     },
     "henan-energy-home": {
       "fingerprint": "ae95977070ce0cf42ca30be0f0f50caa856a1e970c3c27cfaff6c6cfe350b2ba",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "longmay-home": {
-      "fingerprint": "78accc517a71da84075b158d7b795fe75fc53a06d81071a4fdd5aa2f158cd4f3",
+      "fingerprint": "99821767b2efa776d135a4550191b7bb8d7b92434618db0f70c66bd375a1c1a7",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "shandong-gold-home": {
       "fingerprint": "e380800b26866c49583e293b24b8248bb57848cf3cfd357fdad81214dabee911",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "jiangxi-copper-home": {
-      "fingerprint": "de81a03de7691d185e71e87322e55f5260676f0d612c574bb10883832f77012a",
+      "fingerprint": "edc5a3a04618dc70e8ebfd6445060756b6354029e964b58829ec028b85eb279c",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "yunnan-tin-home": {
       "fingerprint": "ba7c9530f594eeef40a9c430aa669e6f4fe67a881d28ac850e079daaa3a1a405",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "baogang-home": {
       "fingerprint": "88797a914eda7f20b2e82f154daf2132ae9ff4f91d3712114a9d1635d15d2b6e",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": "2026-07-14T22:27:41.377901+08:00",
-      "failureCount": 145,
+      "failureCount": 146,
       "error": "HTTPSConnectionPool(host='www.btsteel.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.btsteel.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "northern-rare-earth-home": {
-      "fingerprint": "dca81df2d506f93909b461ec76e41c09debcf7a5cdbaf42e95a6e790cc4c5a4f",
+      "fingerprint": "28241b8858721c7454354678f1cc2aaf67cb757d23347838b17c696b0ca585b8",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "ansteel-home": {
       "fingerprint": "b1edf8c5a826e30be3856771392e8c7dabd28dc37b98374767ad14c69d7251c7",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "shougang-home": {
       "fingerprint": "bacda4333f60bb0d3500f0f44d7e89250641a035a0b5272a4d834353417cd3e6",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "hbisco-home": {
       "fingerprint": "954c8f562f22e2678b3ddf48bf809b4de302614bb0fdf5412afbc2dfe61adac9",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "jiugang-home": {
       "fingerprint": "f21701050404c9e46e811e123f3344d1acb3ae01ec6ec832ed16cc1973e313a2",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "zhaojin-home": {
       "fingerprint": "98887c50ef24a8fbf75ca43d752a9545903de3615d08c7a11f198179a227e258",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "powerchina-careers": {
       "fingerprint": "c03f4bcbc902a937102f6ecd1278b3c2674d500bb647ec4b1efa3f20334f40c7",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": "2026-10-29T01:02:51.950399+08:00",
-      "failureCount": 42,
+      "failureCount": 43,
       "error": "404 Client Error: Not Found for url: https://www.powerchina.cn/col/col7436/index.html"
     },
     "energy-china-careers": {
       "fingerprint": "141dd8f065ff504d81ce0b5854fa44ed530addc06bf1751d976c2655d681daa4",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "crec-careers": {
       "fingerprint": "c662e0fee67e46ea80bd6436786f7952b34c9daeb388ddc6024514039baf0e32",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "crcc-careers": {
       "fingerprint": "",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "HTTPSConnectionPool(host='crcc.hotjob.cn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='crcc.hotjob.cn', port=443): Failed to resolve 'crcc.hotjob.cn' ([Errno -2] Name or service not known)\"))"
     },
     "cccc-careers": {
       "fingerprint": "e05a2c1e35719203d5ee0ac0d605bf8ecfdbede472b9374e06f92c37056ce7cb",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "cscec-careers": {
       "fingerprint": "",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "HTTPSConnectionPool(host='job.cscec.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='job.cscec.com', port=443): Failed to resolve 'job.cscec.com' ([Errno -2] Name or service not known)\"))"
     },
     "china-aneng-home": {
       "fingerprint": "6c3289c19307e8dc84d49591701ca6ee3f58e08d7e6a15bf66b042b2e40d83ac",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": "2026-07-14T22:27:41.377901+08:00",
-      "failureCount": 145,
-      "error": "412 Client Error: Precondition Failed for url: https://www.china-an.cn/"
+      "failureCount": 146,
+      "error": "HTTPSConnectionPool(host='www.china-an.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.china-an.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "cgs-recruitment": {
       "fingerprint": "de6745a5b67bd7eaa404e45714bf09e1542d997fc41ae236e21e72a8390bedc3",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "sasac-recruitment": {
       "fingerprint": "",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "HTTPSConnectionPool(host='www.sasac.gov.cn', port=443): Max retries exceeded with url: /n2588035/n2588325/n2588350/index.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.sasac.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "iguopin": {
       "fingerprint": "b69834a85ac03f7396d61452f6f2b7873324ee6ce78ad3a851600fc72f153839",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "ncss": {
       "fingerprint": "241add91c408b42f0dd7c5ad7a882af0ef16643ec3ff62bb2b68a44fd7a8a719",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "mohrss-central-jobs": {
       "fingerprint": "",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "HTTPSConnectionPool(host='job.mohrss.gov.cn', port=443): Max retries exceeded with url: /qyzp/index.jhtml (Caused by NewConnectionError(\"HTTPSConnection(host='job.mohrss.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "sasac-mobile-jobs": {
       "fingerprint": "",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "HTTPSConnectionPool(host='wap.sasac.gov.cn', port=443): Max retries exceeded with url: /n2588035/n2588325/n2588350/index.html (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     "sasac-iguopin-jobs": {
       "fingerprint": "1f793fd50c5b646ac6c7bb3670a6c160b2016cd45b7e63581994798bf26feb98",
       "status": "success",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
-      "lastSuccessAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
+      "lastSuccessAt": "2026-12-12T11:59:48.824847+08:00",
       "failureCount": 0,
       "error": null
     },
     "shaanxi-sasac-jobs": {
       "fingerprint": "ba710150af57bf5db489f399efd0c68ccf71c461942d3681c0409b8f8c2fa482",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": "2026-07-14T22:27:41.377901+08:00",
-      "failureCount": 145,
+      "failureCount": 146,
       "error": "HTTPSConnectionPool(host='sxgz.shaanxi.gov.cn', port=443): Max retries exceeded with url: /zfxxgk/fdzdgk/rsxx/zp/ (Caused by NewConnectionError(\"HTTPSConnection(host='sxgz.shaanxi.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "shanxi-sasac-jobs": {
       "fingerprint": "736521c87fd2a2733cc6b6dbb7e0ee2ce5877e968a8147858bf9ca8f230d43c5",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": "2026-07-14T22:27:41.377901+08:00",
-      "failureCount": 145,
+      "failureCount": 146,
       "error": "HTTPSConnectionPool(host='gzw.shanxi.gov.cn', port=443): Max retries exceeded with url: /xwfb/gqzp/index.shtml (Caused by NewConnectionError(\"HTTPSConnection(host='gzw.shanxi.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "anhui-sasac-jobs": {
       "fingerprint": "",
       "status": "restricted",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "403 Client Error: Forbidden for url: https://gzw.ah.gov.cn/ssqy/qyzp/index.html"
     },
     "hebei-sasac-jobs": {
       "fingerprint": "",
       "status": "failed",
-      "lastCheckedAt": "2026-12-11T12:15:12.506924+08:00",
+      "lastCheckedAt": "2026-12-12T11:59:48.824847+08:00",
       "lastSuccessAt": null,
-      "failureCount": 148,
+      "failureCount": 149,
       "error": "HTTPSConnectionPool(host='hbsa.hebei.gov.cn', port=443): Max retries exceeded with url: /TZGG197/index.html (Caused by NewConnectionError(\"HTTPSConnection(host='hbsa.hebei.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     }
   }
