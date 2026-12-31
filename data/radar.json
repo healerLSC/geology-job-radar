@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T06:04:57.551292+08:00",
-  "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+  "generatedAt": "2027-01-01T02:30:39.314421+08:00",
+  "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
   "jobs": [
     {
       "id": "sty-2027-campus",
@@ -82,7 +82,7 @@
         "sasac-iguopin-jobs"
       ],
       "firstSeenAt": "2026-12-02T16:34:20.087633+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
       "status": "可投",
       "evidence": "地质学",
       "ruleId": "major.exact",
@@ -98,7 +98,7 @@
           "url": "https://cujiuye.iguopin.com/job/detail?id=217482546198349081",
           "tier": "l2",
           "trust": "authoritative",
-          "discoveredAt": "2026-12-31T06:04:57.551292+08:00"
+          "discoveredAt": "2027-01-01T02:30:39.314421+08:00"
         }
       ],
       "fallbackUsed": true
@@ -132,7 +132,7 @@
         "sasac-iguopin-jobs"
       ],
       "firstSeenAt": "2026-11-07T01:51:39.267152+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
       "status": "可投",
       "evidence": "地质类",
       "ruleId": "major.related",
@@ -148,7 +148,7 @@
           "url": "https://cujiuye.iguopin.com/job/detail?id=224866220938100745",
           "tier": "l2",
           "trust": "authoritative",
-          "discoveredAt": "2026-12-31T06:04:57.551292+08:00"
+          "discoveredAt": "2027-01-01T02:30:39.314421+08:00"
         }
       ],
       "fallbackUsed": true
@@ -182,7 +182,7 @@
         "sasac-iguopin-jobs"
       ],
       "firstSeenAt": "2026-10-09T01:47:09.665323+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
       "status": "可投",
       "evidence": "地质学",
       "ruleId": "major.exact",
@@ -198,7 +198,7 @@
           "url": "https://cujiuye.iguopin.com/job/detail?id=221724007831963125",
           "tier": "l2",
           "trust": "authoritative",
-          "discoveredAt": "2026-12-31T06:04:57.551292+08:00"
+          "discoveredAt": "2027-01-01T02:30:39.314421+08:00"
         }
       ],
       "fallbackUsed": true
@@ -234,7 +234,7 @@
         "sasac-iguopin-jobs"
       ],
       "firstSeenAt": "2026-10-09T01:47:09.665323+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
       "status": "可投",
       "evidence": "地质学",
       "ruleId": "major.exact",
@@ -250,7 +250,7 @@
           "url": "https://cujiuye.iguopin.com/job/detail?id=221537591269262813",
           "tier": "l2",
           "trust": "authoritative",
-          "discoveredAt": "2026-12-31T06:04:57.551292+08:00"
+          "discoveredAt": "2027-01-01T02:30:39.314421+08:00"
         },
         {
           "sourceId": "sasac-iguopin-jobs",
@@ -258,7 +258,7 @@
           "url": "https://cujiuye.iguopin.com/job/detail?id=221941413154129405",
           "tier": "l2",
           "trust": "authoritative",
-          "discoveredAt": "2026-12-31T06:04:57.551292+08:00"
+          "discoveredAt": "2027-01-01T02:30:39.314421+08:00"
         }
       ],
       "fallbackUsed": true
@@ -294,7 +294,7 @@
         "sasac-iguopin-jobs"
       ],
       "firstSeenAt": "2026-09-16T23:21:33.208759+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
       "status": "可投",
       "evidence": "地质类",
       "ruleId": "major.related",
@@ -352,7 +352,7 @@
         "sasac-iguopin-jobs"
       ],
       "firstSeenAt": "2026-09-15T23:29:12.004970+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
       "status": "可投",
       "evidence": "地质类",
       "ruleId": "major.related",
@@ -403,7 +403,7 @@
         "sasac-iguopin-jobs"
       ],
       "firstSeenAt": "2026-09-15T23:29:12.004970+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
       "status": "可投",
       "evidence": "地质类",
       "ruleId": "major.related",
@@ -419,7 +419,7 @@
           "url": "https://cujiuye.iguopin.com/job/detail?id=218375919981559914",
           "tier": "l2",
           "trust": "authoritative",
-          "discoveredAt": "2026-12-31T06:04:57.551292+08:00"
+          "discoveredAt": "2027-01-01T02:30:39.314421+08:00"
         }
       ],
       "fallbackUsed": true
@@ -453,7 +453,7 @@
         "sasac-iguopin-jobs"
       ],
       "firstSeenAt": "2026-09-15T23:29:12.004970+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
       "status": "可投",
       "evidence": "地质学",
       "ruleId": "major.exact",
@@ -469,7 +469,7 @@
           "url": "https://cujiuye.iguopin.com/job/detail?id=218383514221936785",
           "tier": "l2",
           "trust": "authoritative",
-          "discoveredAt": "2026-12-31T06:04:57.551292+08:00"
+          "discoveredAt": "2027-01-01T02:30:39.314421+08:00"
         }
       ],
       "fallbackUsed": true
@@ -503,7 +503,7 @@
         "sasac-iguopin-jobs"
       ],
       "firstSeenAt": "2026-09-10T22:55:34.282478+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
       "status": "可投",
       "evidence": "地质学",
       "ruleId": "major.exact",
@@ -556,7 +556,7 @@
         "sasac-iguopin-jobs"
       ],
       "firstSeenAt": "2026-08-24T19:32:46.921136+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
       "status": "可投",
       "evidence": "地质类",
       "ruleId": "major.related",
@@ -572,7 +572,7 @@
           "url": "https://cujiuye.iguopin.com/job/detail?id=215134964469990757",
           "tier": "l2",
           "trust": "authoritative",
-          "discoveredAt": "2026-12-31T06:04:57.551292+08:00"
+          "discoveredAt": "2027-01-01T02:30:39.314421+08:00"
         },
         {
           "sourceId": "sasac-iguopin-jobs",
@@ -580,7 +580,7 @@
           "url": "https://cujiuye.iguopin.com/job/detail?id=215134966516811109",
           "tier": "l2",
           "trust": "authoritative",
-          "discoveredAt": "2026-12-31T06:04:57.551292+08:00"
+          "discoveredAt": "2027-01-01T02:30:39.314421+08:00"
         },
         {
           "sourceId": "sasac-iguopin-jobs",
@@ -588,7 +588,7 @@
           "url": "https://cujiuye.iguopin.com/job/detail?id=215134969184388453",
           "tier": "l2",
           "trust": "authoritative",
-          "discoveredAt": "2026-12-31T06:04:57.551292+08:00"
+          "discoveredAt": "2027-01-01T02:30:39.314421+08:00"
         }
       ],
       "fallbackUsed": true
@@ -622,7 +622,7 @@
         "sasac-iguopin-jobs"
       ],
       "firstSeenAt": "2026-12-03T21:10:29.454237+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
       "status": "可投",
       "evidence": "地质类",
       "ruleId": "major.related",
@@ -638,7 +638,7 @@
           "url": "https://cujiuye.iguopin.com/job/detail?id=215310327900800527",
           "tier": "l2",
           "trust": "authoritative",
-          "discoveredAt": "2026-12-31T06:04:57.551292+08:00"
+          "discoveredAt": "2027-01-01T02:30:39.314421+08:00"
         }
       ],
       "fallbackUsed": true
@@ -672,7 +672,7 @@
         "sasac-iguopin-jobs"
       ],
       "firstSeenAt": "2026-08-25T19:32:06.357634+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
       "status": "可投",
       "evidence": "地质类",
       "ruleId": "major.related",
@@ -688,11 +688,427 @@
           "url": "https://cujiuye.iguopin.com/job/detail?id=215303936872023565",
           "tier": "l2",
           "trust": "authoritative",
-          "discoveredAt": "2026-12-31T06:04:57.551292+08:00"
+          "discoveredAt": "2027-01-01T02:30:39.314421+08:00"
         }
       ],
       "fallbackUsed": true
     },
+    {
+      "id": "1ca5d4cccdb496c2",
+      "company": "上海城建国际工程有限公司",
+      "parent": "其他企业",
+      "batch": "2027届校园招聘",
+      "publishedAt": "2026-10-13",
+      "deadline": "2027-01-10T23:59:00+08:00",
+      "deadlineLabel": "2027-01-10",
+      "roles": [
+        "2027届校招-安全管理岗"
+      ],
+      "education": "本科",
+      "majors": "安全科学与工程类",
+      "locations": [
+        "新加坡"
+      ],
+      "priority": "专业匹配较弱",
+      "match": "工程类限定",
+      "sector": "扩展发现",
+      "conditions": [],
+      "assessment": "命中“采矿工程”；按规则 major.engineering_only 判定。",
+      "officialUrl": "https://cujiuye.iguopin.com/job/detail?id=222373387006117629",
+      "mirrorUrls": [],
+      "sourceType": "国资央企权威平台",
+      "sourceTrust": "authoritative",
+      "sourceIds": [
+        "sasac-iguopin-jobs"
+      ],
+      "firstSeenAt": "2026-10-14T02:03:20.185498+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
+      "status": "可投",
+      "evidence": "采矿工程",
+      "ruleId": "major.engineering_only",
+      "changeSummary": "条件或来源已更新",
+      "registryScope": "discovered",
+      "employerType": "其他企业",
+      "majorCategory": "engineering-only",
+      "verificationStatus": "authoritative",
+      "sourceEvidence": [
+        {
+          "sourceId": "sasac-iguopin-jobs",
+          "name": "国资央企招聘平台",
+          "url": "https://cujiuye.iguopin.com/job/detail?id=222373387006117629",
+          "tier": "l2",
+          "trust": "authoritative",
+          "discoveredAt": "2026-10-14T23:44:49.970517+08:00"
+        }
+      ],
+      "fallbackUsed": true
+    },
+    {
+      "id": "73c9abc1a13873fb",
+      "company": "中国能源建设集团湖南省电力设计院有限公司",
+      "parent": "其他企业",
+      "batch": "2027届校园招聘",
+      "publishedAt": "2026-09-07",
+      "deadline": "2027-01-31T23:59:00+08:00",
+      "deadlineLabel": "2027-01-31",
+      "roles": [
+        "岩土工程师"
+      ],
+      "education": "硕士",
+      "majors": "地质资源与地质工程类",
+      "locations": [
+        "长沙-雨花区"
+      ],
+      "priority": "专业匹配较弱",
+      "match": "工程类限定",
+      "sector": "扩展发现",
+      "conditions": [],
+      "assessment": "命中“地质工程”；按规则 major.engineering_only 判定。",
+      "officialUrl": "https://cujiuye.iguopin.com/job/detail?id=215451692974474821",
+      "mirrorUrls": [],
+      "sourceType": "国资央企权威平台",
+      "sourceTrust": "authoritative",
+      "sourceIds": [
+        "sasac-iguopin-jobs"
+      ],
+      "firstSeenAt": "2026-08-26T19:33:40.231980+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
+      "status": "可投",
+      "evidence": "地质工程",
+      "ruleId": "major.engineering_only",
+      "changeSummary": "条件或来源已更新",
+      "registryScope": "discovered",
+      "employerType": "其他企业",
+      "majorCategory": "engineering-only",
+      "verificationStatus": "authoritative",
+      "sourceEvidence": [
+        {
+          "sourceId": "sasac-iguopin-jobs",
+          "name": "国资央企招聘平台",
+          "url": "https://cujiuye.iguopin.com/job/detail?id=215451692974474821",
+          "tier": "l2",
+          "trust": "authoritative",
+          "discoveredAt": "2026-08-29T23:32:35.689269+08:00"
+        }
+      ],
+      "fallbackUsed": true
+    },
+    {
+      "id": "4e3125c8be9fc082",
+      "company": "中色非洲矿业有限公司",
+      "parent": "其他企业",
+      "batch": "2027届校园招聘",
+      "publishedAt": "2026-09-04",
+      "deadline": "2027-08-31T23:59:00+08:00",
+      "deadlineLabel": "2027-08-31",
+      "roles": [
+        "采矿工程师"
+      ],
+      "education": "博士",
+      "majors": "金属与非金属矿类",
+      "locations": [
+        "赞比亚"
+      ],
+      "priority": "专业匹配较弱",
+      "match": "工程类限定",
+      "sector": "扩展发现",
+      "conditions": [],
+      "assessment": "命中“采矿工程”；按规则 major.engineering_only 判定。",
+      "officialUrl": "https://cujiuye.iguopin.com/job/detail?id=216758717859758089",
+      "mirrorUrls": [],
+      "sourceType": "国资央企权威平台",
+      "sourceTrust": "authoritative",
+      "sourceIds": [
+        "sasac-iguopin-jobs"
+      ],
+      "firstSeenAt": "2026-09-04T22:52:17.579702+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
+      "status": "可投",
+      "evidence": "采矿工程",
+      "ruleId": "major.engineering_only",
+      "changeSummary": "条件或来源已更新",
+      "registryScope": "discovered",
+      "employerType": "其他企业",
+      "majorCategory": "engineering-only",
+      "verificationStatus": "authoritative",
+      "sourceEvidence": [
+        {
+          "sourceId": "sasac-iguopin-jobs",
+          "name": "国资央企招聘平台",
+          "url": "https://cujiuye.iguopin.com/job/detail?id=216758717859758089",
+          "tier": "l2",
+          "trust": "authoritative",
+          "discoveredAt": "2027-01-01T02:30:39.314421+08:00"
+        }
+      ],
+      "fallbackUsed": true
+    },
+    {
+      "id": "d8ae017496420ea5",
+      "company": "中国能源建设集团湖南省电力设计院有限公司",
+      "parent": "其他企业",
+      "batch": "2027届校园招聘",
+      "publishedAt": "2026-08-31",
+      "deadline": "2027-01-31T23:59:00+08:00",
+      "deadlineLabel": "2027-01-31",
+      "roles": [
+        "岩土工程师"
+      ],
+      "education": "硕士",
+      "majors": "地质资源与地质工程类",
+      "locations": [
+        "长沙-雨花区"
+      ],
+      "priority": "专业匹配较弱",
+      "match": "工程类限定",
+      "sector": "扩展发现",
+      "conditions": [],
+      "assessment": "命中“地质工程”；按规则 major.engineering_only 判定。",
+      "officialUrl": "https://cujiuye.iguopin.com/job/detail?id=215451692974474821",
+      "mirrorUrls": [],
+      "sourceType": "国资央企权威平台",
+      "sourceTrust": "authoritative",
+      "sourceIds": [
+        "sasac-iguopin-jobs"
+      ],
+      "firstSeenAt": "2026-09-01T01:56:51.701391+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
+      "status": "可投",
+      "evidence": "地质工程",
+      "ruleId": "major.engineering_only",
+      "changeSummary": "条件或来源已更新",
+      "registryScope": "discovered",
+      "employerType": "其他企业",
+      "majorCategory": "engineering-only",
+      "verificationStatus": "authoritative",
+      "sourceEvidence": [
+        {
+          "sourceId": "sasac-iguopin-jobs",
+          "name": "国资央企招聘平台",
+          "url": "https://cujiuye.iguopin.com/job/detail?id=215451692974474821",
+          "tier": "l2",
+          "trust": "authoritative",
+          "discoveredAt": "2026-10-14T23:44:49.970517+08:00"
+        }
+      ],
+      "fallbackUsed": true
+    },
+    {
+      "id": "4faad7e381ddc441",
+      "company": "中国能源建设集团湖南省电力设计院有限公司",
+      "parent": "其他企业",
+      "batch": "2027届校园招聘",
+      "publishedAt": "2026-08-30",
+      "deadline": "2027-01-31T23:59:00+08:00",
+      "deadlineLabel": "2027-01-31",
+      "roles": [
+        "岩土工程师"
+      ],
+      "education": "硕士",
+      "majors": "地质资源与地质工程类",
+      "locations": [
+        "长沙-雨花区"
+      ],
+      "priority": "专业匹配较弱",
+      "match": "工程类限定",
+      "sector": "扩展发现",
+      "conditions": [],
+      "assessment": "命中“地质工程”；按规则 major.engineering_only 判定。",
+      "officialUrl": "https://cujiuye.iguopin.com/job/detail?id=215451692974474821",
+      "mirrorUrls": [],
+      "sourceType": "国资央企权威平台",
+      "sourceTrust": "authoritative",
+      "sourceIds": [
+        "sasac-iguopin-jobs"
+      ],
+      "firstSeenAt": "2026-08-30T23:15:46.416454+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
+      "status": "可投",
+      "evidence": "地质工程",
+      "ruleId": "major.engineering_only",
+      "changeSummary": "首次发现",
+      "registryScope": "discovered",
+      "employerType": "其他企业",
+      "majorCategory": "engineering-only",
+      "verificationStatus": "authoritative",
+      "sourceEvidence": [
+        {
+          "sourceId": "sasac-iguopin-jobs",
+          "name": "国资央企招聘平台",
+          "url": "https://cujiuye.iguopin.com/job/detail?id=215451692974474821",
+          "tier": "l2",
+          "trust": "authoritative",
+          "discoveredAt": "2026-08-30T23:15:46.416454+08:00"
+        }
+      ],
+      "fallbackUsed": true
+    },
+    {
+      "id": "8b982aa53a147a5b",
+      "company": "中国能源建设集团安徽省电力设计院有限公司",
+      "parent": "其他企业",
+      "batch": "2027届校园招聘",
+      "publishedAt": "2026-08-27",
+      "deadline": "2027-05-31T23:59:00+08:00",
+      "deadlineLabel": "2027-05-31",
+      "roles": [
+        "地质工程师"
+      ],
+      "education": "硕士",
+      "majors": "地质资源与地质工程类",
+      "locations": [
+        "合肥-蜀山区"
+      ],
+      "priority": "专业匹配较弱",
+      "match": "工程类限定",
+      "sector": "扩展发现",
+      "conditions": [],
+      "assessment": "命中“地质工程、勘查技术与工程”；按规则 major.engineering_only 判定。",
+      "officialUrl": "https://cujiuye.iguopin.com/job/detail?id=215457050426082894",
+      "mirrorUrls": [],
+      "sourceType": "国资央企权威平台",
+      "sourceTrust": "authoritative",
+      "sourceIds": [
+        "sasac-iguopin-jobs"
+      ],
+      "firstSeenAt": "2026-08-26T19:33:40.231980+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
+      "status": "可投",
+      "evidence": "地质工程、勘查技术与工程",
+      "ruleId": "major.engineering_only",
+      "changeSummary": "条件或来源已更新",
+      "registryScope": "discovered",
+      "employerType": "其他企业",
+      "majorCategory": "engineering-only",
+      "verificationStatus": "authoritative",
+      "sourceEvidence": [
+        {
+          "sourceId": "sasac-iguopin-jobs",
+          "name": "国资央企招聘平台",
+          "url": "https://cujiuye.iguopin.com/job/detail?id=215457050426082894",
+          "tier": "l2",
+          "trust": "authoritative",
+          "discoveredAt": "2027-01-01T02:30:39.314421+08:00"
+        }
+      ],
+      "fallbackUsed": true
+    },
+    {
+      "id": "6311a385e16e99fd",
+      "company": "航天规划设计集团有限公司",
+      "parent": "其他企业",
+      "batch": "2027届校园招聘",
+      "publishedAt": "2026-08-24",
+      "deadline": "2027-08-31T23:59:00+08:00",
+      "deadlineLabel": "2027-08-31",
+      "roles": [
+        "2027届测绘专业技术岗"
+      ],
+      "education": "硕士",
+      "majors": "测绘类、测绘科学与技术类、地质资源与地质工程类",
+      "locations": [
+        "北京-大兴区"
+      ],
+      "priority": "专业匹配较弱",
+      "match": "工程类限定",
+      "sector": "扩展发现",
+      "conditions": [],
+      "assessment": "命中“地质工程”；按规则 major.engineering_only 判定。",
+      "officialUrl": "https://cujiuye.iguopin.com/job/detail?id=218632098406203611",
+      "mirrorUrls": [
+        "https://cujiuye.iguopin.com/job/detail?id=218632100939563227"
+      ],
+      "sourceType": "国资央企权威平台",
+      "sourceTrust": "authoritative",
+      "sourceIds": [
+        "sasac-iguopin-jobs"
+      ],
+      "firstSeenAt": "2026-09-30T00:49:50.836822+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
+      "status": "可投",
+      "evidence": "地质工程",
+      "ruleId": "major.engineering_only",
+      "changeSummary": "条件或来源已更新",
+      "registryScope": "discovered",
+      "employerType": "其他企业",
+      "majorCategory": "engineering-only",
+      "verificationStatus": "authoritative",
+      "sourceEvidence": [
+        {
+          "sourceId": "sasac-iguopin-jobs",
+          "name": "国资央企招聘平台",
+          "url": "https://cujiuye.iguopin.com/job/detail?id=218632098406203611",
+          "tier": "l2",
+          "trust": "authoritative",
+          "discoveredAt": "2026-10-14T23:44:49.970517+08:00"
+        },
+        {
+          "sourceId": "sasac-iguopin-jobs",
+          "name": "国资央企招聘平台",
+          "url": "https://cujiuye.iguopin.com/job/detail?id=218632100939563227",
+          "tier": "l2",
+          "trust": "authoritative",
+          "discoveredAt": "2026-10-14T23:44:49.970517+08:00"
+        }
+      ],
+      "fallbackUsed": true
+    },
+    {
+      "id": "crigc-2027-summer",
+      "company": "中铁第六勘察设计院集团有限公司",
+      "parent": "中国中铁",
+      "batch": "2027届暑期实习及高校毕业生招聘",
+      "publishedAt": "2026-06-20",
+      "deadline": null,
+      "deadlineLabel": "官方未注明",
+      "roles": [
+        "西安院·地质工程",
+        "勘察院·工程地质",
+        "勘察院·物探"
+      ],
+      "education": "硕士研究生及以上",
+      "majors": "地质工程、工程地质、物探等相关专业",
+      "locations": [
+        "北京",
+        "天津",
+        "西安",
+        "广州",
+        "合肥",
+        "洛阳"
+      ],
+      "priority": "专业匹配较弱",
+      "match": "工程类限定",
+      "sector": "勘察设计",
+      "conditions": [
+        "专业须与招聘职位相关",
+        "暑期实习地点为西安、广州、合肥",
+        "实习1—2个月，优秀者优先预录用"
+      ],
+      "assessment": "公告只列出地质工程、工程地质和物探，没有明确“地质学”。不能自动视为专业匹配，投递前需向用人单位确认是否接受地质学理学硕士。",
+      "officialUrl": "https://mp.weixin.qq.com/s/xxWGlrPtdBVTkhz7Jm6Cow",
+      "mirrorUrls": [
+        "https://campus.niuqizp.com/job-v8k5zzzzZ.html"
+      ],
+      "sourceType": "官方公众号",
+      "sourceTrust": "official",
+      "sourceIds": [
+        "crec-careers"
+      ],
+      "firstSeenAt": "2026-07-14T19:00:00+08:00",
+      "lastConfirmedAt": "2027-01-01T02:30:39.314421+08:00",
+      "status": "可投",
+      "evidence": "地质工程、工程地质、物探",
+      "ruleId": "major.engineering_only",
+      "changeSummary": "首次发现",
+      "registryScope": "base",
+      "employerType": "基础名册单位",
+      "majorCategory": "engineering-only",
+      "verificationStatus": "official",
+      "sourceEvidence": [],
+      "fallbackUsed": false
+    }
+  ],
+  "history": [
     {
       "id": "c2a3a9f7b66597ab",
       "company": "青海中煤地质工程有限责任公司",
@@ -735,10 +1151,10 @@
       ],
       "firstSeenAt": "2026-10-29T01:02:51.950399+08:00",
       "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
-      "status": "可投",
+      "status": "已截止",
       "evidence": "地质工程",
       "ruleId": "major.engineering_only",
-      "changeSummary": "条件或来源已更新",
+      "changeSummary": "报名截止",
       "registryScope": "discovered",
       "employerType": "其他企业",
       "majorCategory": "engineering-only",
@@ -843,432 +1259,6 @@
       ],
       "fallbackUsed": true
     },
-    {
-      "id": "1ca5d4cccdb496c2",
-      "company": "上海城建国际工程有限公司",
-      "parent": "其他企业",
-      "batch": "2027届校园招聘",
-      "publishedAt": "2026-10-13",
-      "deadline": "2027-01-10T23:59:00+08:00",
-      "deadlineLabel": "2027-01-10",
-      "roles": [
-        "2027届校招-安全管理岗"
-      ],
-      "education": "本科",
-      "majors": "安全科学与工程类",
-      "locations": [
-        "新加坡"
-      ],
-      "priority": "专业匹配较弱",
-      "match": "工程类限定",
-      "sector": "扩展发现",
-      "conditions": [],
-      "assessment": "命中“采矿工程”；按规则 major.engineering_only 判定。",
-      "officialUrl": "https://cujiuye.iguopin.com/job/detail?id=222373387006117629",
-      "mirrorUrls": [],
-      "sourceType": "国资央企权威平台",
-      "sourceTrust": "authoritative",
-      "sourceIds": [
-        "sasac-iguopin-jobs"
-      ],
-      "firstSeenAt": "2026-10-14T02:03:20.185498+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
-      "status": "可投",
-      "evidence": "采矿工程",
-      "ruleId": "major.engineering_only",
-      "changeSummary": "条件或来源已更新",
-      "registryScope": "discovered",
-      "employerType": "其他企业",
-      "majorCategory": "engineering-only",
-      "verificationStatus": "authoritative",
-      "sourceEvidence": [
-        {
-          "sourceId": "sasac-iguopin-jobs",
-          "name": "国资央企招聘平台",
-          "url": "https://cujiuye.iguopin.com/job/detail?id=222373387006117629",
-          "tier": "l2",
-          "trust": "authoritative",
-          "discoveredAt": "2026-10-14T23:44:49.970517+08:00"
-        }
-      ],
-      "fallbackUsed": true
-    },
-    {
-      "id": "73c9abc1a13873fb",
-      "company": "中国能源建设集团湖南省电力设计院有限公司",
-      "parent": "其他企业",
-      "batch": "2027届校园招聘",
-      "publishedAt": "2026-09-07",
-      "deadline": "2027-01-31T23:59:00+08:00",
-      "deadlineLabel": "2027-01-31",
-      "roles": [
-        "岩土工程师"
-      ],
-      "education": "硕士",
-      "majors": "地质资源与地质工程类",
-      "locations": [
-        "长沙-雨花区"
-      ],
-      "priority": "专业匹配较弱",
-      "match": "工程类限定",
-      "sector": "扩展发现",
-      "conditions": [],
-      "assessment": "命中“地质工程”；按规则 major.engineering_only 判定。",
-      "officialUrl": "https://cujiuye.iguopin.com/job/detail?id=215451692974474821",
-      "mirrorUrls": [],
-      "sourceType": "国资央企权威平台",
-      "sourceTrust": "authoritative",
-      "sourceIds": [
-        "sasac-iguopin-jobs"
-      ],
-      "firstSeenAt": "2026-08-26T19:33:40.231980+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
-      "status": "可投",
-      "evidence": "地质工程",
-      "ruleId": "major.engineering_only",
-      "changeSummary": "条件或来源已更新",
-      "registryScope": "discovered",
-      "employerType": "其他企业",
-      "majorCategory": "engineering-only",
-      "verificationStatus": "authoritative",
-      "sourceEvidence": [
-        {
-          "sourceId": "sasac-iguopin-jobs",
-          "name": "国资央企招聘平台",
-          "url": "https://cujiuye.iguopin.com/job/detail?id=215451692974474821",
-          "tier": "l2",
-          "trust": "authoritative",
-          "discoveredAt": "2026-08-29T23:32:35.689269+08:00"
-        }
-      ],
-      "fallbackUsed": true
-    },
-    {
-      "id": "4e3125c8be9fc082",
-      "company": "中色非洲矿业有限公司",
-      "parent": "其他企业",
-      "batch": "2027届校园招聘",
-      "publishedAt": "2026-09-04",
-      "deadline": "2027-08-31T23:59:00+08:00",
-      "deadlineLabel": "2027-08-31",
-      "roles": [
-        "采矿工程师"
-      ],
-      "education": "博士",
-      "majors": "金属与非金属矿类",
-      "locations": [
-        "赞比亚"
-      ],
-      "priority": "专业匹配较弱",
-      "match": "工程类限定",
-      "sector": "扩展发现",
-      "conditions": [],
-      "assessment": "命中“采矿工程”；按规则 major.engineering_only 判定。",
-      "officialUrl": "https://cujiuye.iguopin.com/job/detail?id=216758717859758089",
-      "mirrorUrls": [
-        "https://cujiuye.iguopin.com/job/detail?id=216759448306189280"
-      ],
-      "sourceType": "国资央企权威平台",
-      "sourceTrust": "authoritative",
-      "sourceIds": [
-        "sasac-iguopin-jobs"
-      ],
-      "firstSeenAt": "2026-09-04T22:52:17.579702+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
-      "status": "可投",
-      "evidence": "采矿工程",
-      "ruleId": "major.engineering_only",
-      "changeSummary": "条件或来源已更新",
-      "registryScope": "discovered",
-      "employerType": "其他企业",
-      "majorCategory": "engineering-only",
-      "verificationStatus": "authoritative",
-      "sourceEvidence": [
-        {
-          "sourceId": "sasac-iguopin-jobs",
-          "name": "国资央企招聘平台",
-          "url": "https://cujiuye.iguopin.com/job/detail?id=216758717859758089",
-          "tier": "l2",
-          "trust": "authoritative",
-          "discoveredAt": "2026-10-08T01:42:34.319848+08:00"
-        },
-        {
-          "sourceId": "sasac-iguopin-jobs",
-          "name": "国资央企招聘平台",
-          "url": "https://cujiuye.iguopin.com/job/detail?id=216759448306189280",
-          "tier": "l2",
-          "trust": "authoritative",
-          "discoveredAt": "2026-10-08T01:42:34.319848+08:00"
-        }
-      ],
-      "fallbackUsed": true
-    },
-    {
-      "id": "d8ae017496420ea5",
-      "company": "中国能源建设集团湖南省电力设计院有限公司",
-      "parent": "其他企业",
-      "batch": "2027届校园招聘",
-      "publishedAt": "2026-08-31",
-      "deadline": "2027-01-31T23:59:00+08:00",
-      "deadlineLabel": "2027-01-31",
-      "roles": [
-        "岩土工程师"
-      ],
-      "education": "硕士",
-      "majors": "地质资源与地质工程类",
-      "locations": [
-        "长沙-雨花区"
-      ],
-      "priority": "专业匹配较弱",
-      "match": "工程类限定",
-      "sector": "扩展发现",
-      "conditions": [],
-      "assessment": "命中“地质工程”；按规则 major.engineering_only 判定。",
-      "officialUrl": "https://cujiuye.iguopin.com/job/detail?id=215451692974474821",
-      "mirrorUrls": [],
-      "sourceType": "国资央企权威平台",
-      "sourceTrust": "authoritative",
-      "sourceIds": [
-        "sasac-iguopin-jobs"
-      ],
-      "firstSeenAt": "2026-09-01T01:56:51.701391+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
-      "status": "可投",
-      "evidence": "地质工程",
-      "ruleId": "major.engineering_only",
-      "changeSummary": "条件或来源已更新",
-      "registryScope": "discovered",
-      "employerType": "其他企业",
-      "majorCategory": "engineering-only",
-      "verificationStatus": "authoritative",
-      "sourceEvidence": [
-        {
-          "sourceId": "sasac-iguopin-jobs",
-          "name": "国资央企招聘平台",
-          "url": "https://cujiuye.iguopin.com/job/detail?id=215451692974474821",
-          "tier": "l2",
-          "trust": "authoritative",
-          "discoveredAt": "2026-10-14T23:44:49.970517+08:00"
-        }
-      ],
-      "fallbackUsed": true
-    },
-    {
-      "id": "4faad7e381ddc441",
-      "company": "中国能源建设集团湖南省电力设计院有限公司",
-      "parent": "其他企业",
-      "batch": "2027届校园招聘",
-      "publishedAt": "2026-08-30",
-      "deadline": "2027-01-31T23:59:00+08:00",
-      "deadlineLabel": "2027-01-31",
-      "roles": [
-        "岩土工程师"
-      ],
-      "education": "硕士",
-      "majors": "地质资源与地质工程类",
-      "locations": [
-        "长沙-雨花区"
-      ],
-      "priority": "专业匹配较弱",
-      "match": "工程类限定",
-      "sector": "扩展发现",
-      "conditions": [],
-      "assessment": "命中“地质工程”；按规则 major.engineering_only 判定。",
-      "officialUrl": "https://cujiuye.iguopin.com/job/detail?id=215451692974474821",
-      "mirrorUrls": [],
-      "sourceType": "国资央企权威平台",
-      "sourceTrust": "authoritative",
-      "sourceIds": [
-        "sasac-iguopin-jobs"
-      ],
-      "firstSeenAt": "2026-08-30T23:15:46.416454+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
-      "status": "可投",
-      "evidence": "地质工程",
-      "ruleId": "major.engineering_only",
-      "changeSummary": "首次发现",
-      "registryScope": "discovered",
-      "employerType": "其他企业",
-      "majorCategory": "engineering-only",
-      "verificationStatus": "authoritative",
-      "sourceEvidence": [
-        {
-          "sourceId": "sasac-iguopin-jobs",
-          "name": "国资央企招聘平台",
-          "url": "https://cujiuye.iguopin.com/job/detail?id=215451692974474821",
-          "tier": "l2",
-          "trust": "authoritative",
-          "discoveredAt": "2026-08-30T23:15:46.416454+08:00"
-        }
-      ],
-      "fallbackUsed": true
-    },
-    {
-      "id": "8b982aa53a147a5b",
-      "company": "中国能源建设集团安徽省电力设计院有限公司",
-      "parent": "其他企业",
-      "batch": "2027届校园招聘",
-      "publishedAt": "2026-08-27",
-      "deadline": "2027-05-31T23:59:00+08:00",
-      "deadlineLabel": "2027-05-31",
-      "roles": [
-        "地质工程师"
-      ],
-      "education": "硕士",
-      "majors": "地质资源与地质工程类",
-      "locations": [
-        "合肥-蜀山区"
-      ],
-      "priority": "专业匹配较弱",
-      "match": "工程类限定",
-      "sector": "扩展发现",
-      "conditions": [],
-      "assessment": "命中“地质工程、勘查技术与工程”；按规则 major.engineering_only 判定。",
-      "officialUrl": "https://cujiuye.iguopin.com/job/detail?id=215457050426082894",
-      "mirrorUrls": [],
-      "sourceType": "国资央企权威平台",
-      "sourceTrust": "authoritative",
-      "sourceIds": [
-        "sasac-iguopin-jobs"
-      ],
-      "firstSeenAt": "2026-08-26T19:33:40.231980+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
-      "status": "可投",
-      "evidence": "地质工程、勘查技术与工程",
-      "ruleId": "major.engineering_only",
-      "changeSummary": "条件或来源已更新",
-      "registryScope": "discovered",
-      "employerType": "其他企业",
-      "majorCategory": "engineering-only",
-      "verificationStatus": "authoritative",
-      "sourceEvidence": [
-        {
-          "sourceId": "sasac-iguopin-jobs",
-          "name": "国资央企招聘平台",
-          "url": "https://cujiuye.iguopin.com/job/detail?id=215457050426082894",
-          "tier": "l2",
-          "trust": "authoritative",
-          "discoveredAt": "2026-12-31T06:04:57.551292+08:00"
-        }
-      ],
-      "fallbackUsed": true
-    },
-    {
-      "id": "6311a385e16e99fd",
-      "company": "航天规划设计集团有限公司",
-      "parent": "其他企业",
-      "batch": "2027届校园招聘",
-      "publishedAt": "2026-08-24",
-      "deadline": "2027-08-31T23:59:00+08:00",
-      "deadlineLabel": "2027-08-31",
-      "roles": [
-        "2027届测绘专业技术岗"
-      ],
-      "education": "硕士",
-      "majors": "测绘类、测绘科学与技术类、地质资源与地质工程类",
-      "locations": [
-        "北京-大兴区"
-      ],
-      "priority": "专业匹配较弱",
-      "match": "工程类限定",
-      "sector": "扩展发现",
-      "conditions": [],
-      "assessment": "命中“地质工程”；按规则 major.engineering_only 判定。",
-      "officialUrl": "https://cujiuye.iguopin.com/job/detail?id=218632098406203611",
-      "mirrorUrls": [
-        "https://cujiuye.iguopin.com/job/detail?id=218632100939563227"
-      ],
-      "sourceType": "国资央企权威平台",
-      "sourceTrust": "authoritative",
-      "sourceIds": [
-        "sasac-iguopin-jobs"
-      ],
-      "firstSeenAt": "2026-09-30T00:49:50.836822+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
-      "status": "可投",
-      "evidence": "地质工程",
-      "ruleId": "major.engineering_only",
-      "changeSummary": "条件或来源已更新",
-      "registryScope": "discovered",
-      "employerType": "其他企业",
-      "majorCategory": "engineering-only",
-      "verificationStatus": "authoritative",
-      "sourceEvidence": [
-        {
-          "sourceId": "sasac-iguopin-jobs",
-          "name": "国资央企招聘平台",
-          "url": "https://cujiuye.iguopin.com/job/detail?id=218632098406203611",
-          "tier": "l2",
-          "trust": "authoritative",
-          "discoveredAt": "2026-10-14T23:44:49.970517+08:00"
-        },
-        {
-          "sourceId": "sasac-iguopin-jobs",
-          "name": "国资央企招聘平台",
-          "url": "https://cujiuye.iguopin.com/job/detail?id=218632100939563227",
-          "tier": "l2",
-          "trust": "authoritative",
-          "discoveredAt": "2026-10-14T23:44:49.970517+08:00"
-        }
-      ],
-      "fallbackUsed": true
-    },
-    {
-      "id": "crigc-2027-summer",
-      "company": "中铁第六勘察设计院集团有限公司",
-      "parent": "中国中铁",
-      "batch": "2027届暑期实习及高校毕业生招聘",
-      "publishedAt": "2026-06-20",
-      "deadline": null,
-      "deadlineLabel": "官方未注明",
-      "roles": [
-        "西安院·地质工程",
-        "勘察院·工程地质",
-        "勘察院·物探"
-      ],
-      "education": "硕士研究生及以上",
-      "majors": "地质工程、工程地质、物探等相关专业",
-      "locations": [
-        "北京",
-        "天津",
-        "西安",
-        "广州",
-        "合肥",
-        "洛阳"
-      ],
-      "priority": "专业匹配较弱",
-      "match": "工程类限定",
-      "sector": "勘察设计",
-      "conditions": [
-        "专业须与招聘职位相关",
-        "暑期实习地点为西安、广州、合肥",
-        "实习1—2个月，优秀者优先预录用"
-      ],
-      "assessment": "公告只列出地质工程、工程地质和物探，没有明确“地质学”。不能自动视为专业匹配，投递前需向用人单位确认是否接受地质学理学硕士。",
-      "officialUrl": "https://mp.weixin.qq.com/s/xxWGlrPtdBVTkhz7Jm6Cow",
-      "mirrorUrls": [
-        "https://campus.niuqizp.com/job-v8k5zzzzZ.html"
-      ],
-      "sourceType": "官方公众号",
-      "sourceTrust": "official",
-      "sourceIds": [
-        "crec-careers"
-      ],
-      "firstSeenAt": "2026-07-14T19:00:00+08:00",
-      "lastConfirmedAt": "2026-12-31T06:04:57.551292+08:00",
-      "status": "可投",
-      "evidence": "地质工程、工程地质、物探",
-      "ruleId": "major.engineering_only",
-      "changeSummary": "首次发现",
-      "registryScope": "base",
-      "employerType": "基础名册单位",
-      "majorCategory": "engineering-only",
-      "verificationStatus": "official",
-      "sourceEvidence": [],
-      "fallbackUsed": false
-    }
-  ],
-  "history": [
     {
       "id": "dcc98d84ab43141c",
       "company": "中国东方电气集团有限公司",
@@ -2491,9 +2481,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
       "error": "412 Client Error: Precondition Failed for url: https://zhaopin.cnpc.com.cn/"
     },
@@ -2505,8 +2495,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2519,8 +2509,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2533,8 +2523,8 @@
       "tier": "l2",
       "role": "fallback",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2547,8 +2537,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2561,8 +2551,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2575,8 +2565,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2589,9 +2579,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": "2026-07-14T22:27:41.377901+08:00",
-      "failureCount": 165,
+      "failureCount": 166,
       "changed": false,
       "error": "HTTPSConnectionPool(host='www.ccgc.cn', port=443): Max retries exceeded with url: /?mod=zhaopin&tid=129 (Caused by NewConnectionError(\"HTTPSConnection(host='www.ccgc.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
@@ -2603,9 +2593,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
       "error": "HTTPSConnectionPool(host='kczy.ccgc.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='kczy.ccgc.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
@@ -2617,10 +2607,10 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
-      "changed": false,
+      "changed": true,
       "error": null
     },
     {
@@ -2631,9 +2621,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
       "error": "HTTPSConnectionPool(host='www.zykyj.com', port=443): Max retries exceeded with url: /zykyj/879977/938535/index.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.zykyj.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
@@ -2645,8 +2635,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2659,11 +2649,11 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
-      "error": "HTTPSConnectionPool(host='www.hgdyy.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hgdyy.com.cn', port=443) at 0x7fbbc8cae1e0>, 'Connection to www.hgdyy.com.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.hgdyy.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hgdyy.com.cn', port=443) at 0x7f97c4ddf3b0>, 'Connection to www.hgdyy.com.cn timed out. (connect timeout=10)'))"
     },
     {
       "sourceId": "ccgmb-zhejiang",
@@ -2673,8 +2663,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2687,8 +2677,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2701,9 +2691,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
       "error": "HTTPSConnectionPool(host='www.zhhny.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.zhhny.com'. (_ssl.c:1011)\")))"
     },
@@ -2715,8 +2705,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2729,8 +2719,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2743,8 +2733,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2757,8 +2747,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2771,8 +2761,8 @@
       "tier": "l2",
       "role": "fallback",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2785,9 +2775,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "restricted",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
       "error": "公开抓取受限"
     },
@@ -2799,10 +2789,10 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
-      "changed": true,
+      "changed": false,
       "error": null
     },
     {
@@ -2813,9 +2803,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": "2026-12-30T02:39:03.872958+08:00",
-      "failureCount": 1,
+      "failureCount": 2,
       "changed": false,
       "error": "HTTPSConnectionPool(host='zhaopin.pipechina.com.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='zhaopin.pipechina.com.cn', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
     },
@@ -2827,11 +2817,11 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": "2026-12-16T12:58:08.492851+08:00",
-      "failureCount": 15,
+      "failureCount": 16,
       "changed": false,
-      "error": "HTTPSConnectionPool(host='zhaopin.shandong-energy.com', port=443): Max retries exceeded with url: /recruit (Caused by ConnectTimeoutError(<HTTPSConnection(host='zhaopin.shandong-energy.com', port=443) at 0x7fbbc8bb6b40>, 'Connection to zhaopin.shandong-energy.com timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='zhaopin.shandong-energy.com', port=443): Max retries exceeded with url: /recruit (Caused by ConnectTimeoutError(<HTTPSConnection(host='zhaopin.shandong-energy.com', port=443) at 0x7f97c4b22390>, 'Connection to zhaopin.shandong-energy.com timed out. (connect timeout=10)'))"
     },
     {
       "sourceId": "shccig-careers",
@@ -2840,12 +2830,12 @@
       "trust": "official",
       "tier": "l1",
       "role": "primary",
-      "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-30T02:39:03.872958+08:00",
-      "failureCount": 1,
+      "status": "success",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
+      "failureCount": 0,
       "changed": false,
-      "error": "HTTPSConnectionPool(host='webhr.shccig.com', port=443): Max retries exceeded with url: /webhrN2-zp/home (Caused by ConnectTimeoutError(<HTTPSConnection(host='webhr.shccig.com', port=443) at 0x7fbbc8fcec30>, 'Connection to webhr.shccig.com timed out. (connect timeout=10)'))"
+      "error": null
     },
     {
       "sourceId": "jinneng-notices",
@@ -2855,8 +2845,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2869,11 +2859,11 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
-      "error": "404 Client Error:  for url: https://www.sxcc.com.cn/tzgg/"
+      "error": "HTTPSConnectionPool(host='www.sxcc.com.cn', port=443): Max retries exceeded with url: /tzgg/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.sxcc.com.cn', port=443): Read timed out. (read timeout=30)\"))"
     },
     {
       "sourceId": "huaihe-energy-home",
@@ -2883,9 +2873,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
       "error": "HTTPSConnectionPool(host='www.hhnyjt.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.hhnyjt.com', port=443): Failed to resolve 'www.hhnyjt.com' ([Errno -2] Name or service not known)\"))"
     },
@@ -2897,9 +2887,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
       "error": "HTTPSConnectionPool(host='www.jznyjt.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.jznyjt.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
@@ -2911,9 +2901,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": "2026-07-24T20:22:36.365249+08:00",
-      "failureCount": 155,
+      "failureCount": 156,
       "changed": false,
       "error": "未提取到可用正文"
     },
@@ -2925,11 +2915,11 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": "2026-12-14T10:22:40.797851+08:00",
-      "failureCount": 17,
+      "failureCount": 18,
       "changed": false,
-      "error": "HTTPSConnectionPool(host='www.hnecgc.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnecgc.com.cn', port=443) at 0x7fbbc8fcf350>, 'Connection to www.hnecgc.com.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.hnecgc.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnecgc.com.cn', port=443) at 0x7f97c4ccbf80>, 'Connection to www.hnecgc.com.cn timed out. (connect timeout=10)'))"
     },
     {
       "sourceId": "longmay-home",
@@ -2939,9 +2929,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": "2026-12-24T01:46:38.198819+08:00",
-      "failureCount": 7,
+      "failureCount": 8,
       "changed": false,
       "error": "HTTPSConnectionPool(host='www.longmay.com.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.longmay.com.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
@@ -2953,10 +2943,10 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
-      "changed": false,
+      "changed": true,
       "error": null
     },
     {
@@ -2967,10 +2957,10 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
-      "changed": false,
+      "changed": true,
       "error": null
     },
     {
@@ -2981,8 +2971,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -2995,9 +2985,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": "2026-07-14T22:27:41.377901+08:00",
-      "failureCount": 165,
+      "failureCount": 166,
       "changed": false,
       "error": "HTTPSConnectionPool(host='www.btsteel.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.btsteel.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
@@ -3008,12 +2998,12 @@
       "trust": "official",
       "tier": "l1",
       "role": "primary",
-      "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "status": "failed",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
-      "failureCount": 0,
+      "failureCount": 1,
       "changed": false,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.reht.com', port=443): Max retries exceeded with url: /index (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.reht.com', port=443): Read timed out. (read timeout=30)\"))"
     },
     {
       "sourceId": "ansteel-home",
@@ -3023,8 +3013,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -3037,8 +3027,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -3051,10 +3041,10 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
-      "changed": false,
+      "changed": true,
       "error": null
     },
     {
@@ -3065,10 +3055,10 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
-      "changed": true,
+      "changed": false,
       "error": null
     },
     {
@@ -3079,10 +3069,10 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
-      "changed": false,
+      "changed": true,
       "error": null
     },
     {
@@ -3093,9 +3083,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": "2026-10-29T01:02:51.950399+08:00",
-      "failureCount": 62,
+      "failureCount": 63,
       "changed": false,
       "error": "404 Client Error: Not Found for url: https://www.powerchina.cn/col/col7436/index.html"
     },
@@ -3107,8 +3097,8 @@
       "tier": "l2",
       "role": "fallback",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -3121,8 +3111,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -3135,9 +3125,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
       "error": "HTTPSConnectionPool(host='crcc.hotjob.cn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='crcc.hotjob.cn', port=443): Failed to resolve 'crcc.hotjob.cn' ([Errno -2] Name or service not known)\"))"
     },
@@ -3149,8 +3139,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -3163,9 +3153,9 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
       "error": "HTTPSConnectionPool(host='job.cscec.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='job.cscec.com', port=443): Failed to resolve 'job.cscec.com' ([Errno -2] Name or service not known)\"))"
     },
@@ -3177,11 +3167,11 @@
       "tier": "l1",
       "role": "primary",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": "2026-07-14T22:27:41.377901+08:00",
-      "failureCount": 165,
+      "failureCount": 166,
       "changed": false,
-      "error": "HTTPSConnectionPool(host='www.china-an.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.china-an.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "error": "412 Client Error: Precondition Failed for url: https://www.china-an.cn/"
     },
     {
       "sourceId": "cgs-recruitment",
@@ -3191,8 +3181,8 @@
       "tier": "l1",
       "role": "primary",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -3205,9 +3195,9 @@
       "tier": "l2",
       "role": "discovery",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
       "error": "HTTPSConnectionPool(host='www.sasac.gov.cn', port=443): Max retries exceeded with url: /n2588035/n2588325/n2588350/index.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.sasac.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
@@ -3219,8 +3209,8 @@
       "tier": "l2",
       "role": "discovery",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -3233,8 +3223,8 @@
       "tier": "l2",
       "role": "discovery",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": false,
       "error": null
@@ -3247,11 +3237,11 @@
       "tier": "l2",
       "role": "discovery",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
-      "error": "HTTPSConnectionPool(host='job.mohrss.gov.cn', port=443): Max retries exceeded with url: /qyzp/index.jhtml (Caused by NewConnectionError(\"HTTPSConnection(host='job.mohrss.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "error": "HTTPSConnectionPool(host='job.mohrss.gov.cn', port=443): Max retries exceeded with url: /qyzp/index.jhtml (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
     },
     {
       "sourceId": "sasac-mobile-jobs",
@@ -3261,9 +3251,9 @@
       "tier": "l2",
       "role": "discovery",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
       "error": "HTTPSConnectionPool(host='wap.sasac.gov.cn', port=443): Max retries exceeded with url: /n2588035/n2588325/n2588350/index.html (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
@@ -3275,8 +3265,8 @@
       "tier": "l2",
       "role": "discovery",
       "status": "success",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
-      "lastSuccessAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
+      "lastSuccessAt": "2027-01-01T02:30:39.314421+08:00",
       "failureCount": 0,
       "changed": true,
       "error": null
@@ -3289,9 +3279,9 @@
       "tier": "l2",
       "role": "discovery",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": "2026-07-14T22:27:41.377901+08:00",
-      "failureCount": 165,
+      "failureCount": 166,
       "changed": false,
       "error": "HTTPSConnectionPool(host='sxgz.shaanxi.gov.cn', port=443): Max retries exceeded with url: /zfxxgk/fdzdgk/rsxx/zp/ (Caused by NewConnectionError(\"HTTPSConnection(host='sxgz.shaanxi.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
@@ -3303,9 +3293,9 @@
       "tier": "l2",
       "role": "discovery",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": "2026-07-14T22:27:41.377901+08:00",
-      "failureCount": 165,
+      "failureCount": 166,
       "changed": false,
       "error": "HTTPSConnectionPool(host='gzw.shanxi.gov.cn', port=443): Max retries exceeded with url: /xwfb/gqzp/index.shtml (Caused by NewConnectionError(\"HTTPSConnection(host='gzw.shanxi.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
@@ -3317,9 +3307,9 @@
       "tier": "l2",
       "role": "discovery",
       "status": "restricted",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
       "error": "403 Client Error: Forbidden for url: https://gzw.ah.gov.cn/ssqy/qyzp/index.html"
     },
@@ -3331,9 +3321,9 @@
       "tier": "l2",
       "role": "discovery",
       "status": "failed",
-      "lastCheckedAt": "2026-12-31T06:04:57.551292+08:00",
+      "lastCheckedAt": "2027-01-01T02:30:39.314421+08:00",
       "lastSuccessAt": null,
-      "failureCount": 168,
+      "failureCount": 169,
       "changed": false,
       "error": "HTTPSConnectionPool(host='hbsa.hebei.gov.cn', port=443): Max retries exceeded with url: /TZGG197/index.html (Caused by NewConnectionError(\"HTTPSConnection(host='hbsa.hebei.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     }
@@ -3346,15 +3336,15 @@
     "totalSources": 61,
     "checkedSources": 61,
     "unitHealth": {
-      "primary": 198,
-      "fallback": 151,
+      "primary": 200,
+      "fallback": 149,
       "leads": 0,
       "unavailable": 0
     }
   },
   "summary": {
-    "active": 22,
-    "nearDeadline": 1,
+    "active": 21,
+    "nearDeadline": 0,
     "exactMatch": 5,
     "newToday": 0
   }
